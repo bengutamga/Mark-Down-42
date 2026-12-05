@@ -85,6 +85,7 @@ jobs:
   # Testler geçince hangi dala gönderildiyse oradan yayınlar (ikinci derleme yok).
   # Aynı sürüm numarası bir kez yayınlanır: yeni yayın için reels_gozlemci/__init__.py'deki sürümü artır.
   release:
+    timeout-minutes: 20
     if: github.event_name == 'push'
     needs: [windows, eklenti]
     runs-on: ubuntu-latest
